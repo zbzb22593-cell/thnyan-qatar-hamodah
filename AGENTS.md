@@ -34,3 +34,15 @@ storefront. Node.js + Express + Socket.IO backend, static frontend, PostgreSQL
   `frontend/css/style.css` (`.cart-drawer`, `.cart-panel`, `.cart-item`, etc.).
 - `pages/payment.html` computes the order total from the cart: card = full amount;
   cash = 5 ر.ق now with the remainder shown as "المبلغ المتبقي".
+- `saveCart()` → `updateCartBadge()` dispatches `cart:updated` on `document`; the
+  homepage listens to keep its per-card quantity controls and floating cart bar
+  in sync. Any new cart UI should hook the same event.
+
+## Homepage layout
+- `frontend/index.html` uses `body.home-page` with a reference-style storefront:
+  compact header, store title/badges/info strip, 2-column horizontal product
+  cards (image left, info right, "إضافة" button bottom-left), and a fixed
+  floating cart bar. All homepage-specific CSS is scoped under `.home-page` at
+  the end of `frontend/css/style.css`; other pages are unaffected.
+- Card quantity controls reuse `getCart`/`setCartQuantity`/`removeFromCart`;
+  adding from a card calls `addToCart(product, 1)` and then re-syncs the cards.

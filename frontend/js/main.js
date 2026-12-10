@@ -343,6 +343,7 @@ function updateCartBadge() {
     badge.textContent = count;
     badge.style.display = count > 0 ? 'flex' : 'none';
   });
+  document.dispatchEvent(new CustomEvent('cart:updated'));
 }
 
 function openCart() {
