@@ -393,11 +393,10 @@
         document.getElementById('originalPrice').textContent = cartBaseTotal.toFixed(2) + ' ر.ق';
         updateFinalAmount();
       } else if (productId) {
-        fetch(SERVER_URL + '/api/products/' + productId)
-          .then(function(res) { return res.json(); })
-          .then(function(data) {
-            if (data.product) {
-              productPrice = parseFloat(data.product.price);
+        window.fetchProductById(productId)
+          .then(function(product) {
+            if (product) {
+              productPrice = parseFloat(product.price);
               var totalPrice = productPrice * quantity;
               document.getElementById('originalPrice').textContent = totalPrice.toFixed(2) + ' ر.ق';
               updateFinalAmount();

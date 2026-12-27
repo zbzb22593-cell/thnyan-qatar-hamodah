@@ -162,15 +162,30 @@ function showBannedPage(message) {
   `;
 }
 
-async function fetchProducts() {
-  try {
-    const response = await fetch(`${SERVER_URL}/api/products`);
-    const data = await response.json();
-    return data.products || [];
-  } catch (error) {
-    console.error('Error fetching products:', error);
-    return [];
+// Products are served from a static project file so the storefront does not hit the database.
+const PRODUCTS_DATA_URL = '/data/products.json';
+let productsDataPromise = null;
+
+function loadStaticProducts() {
+  if (!productsDataPromise) {
+    productsDataPromise = fetch(PRODUCTS_DATA_URL)
+      .then(response => response.json())
+      .then(data => Array.isArray(data) ? data : (data.products || []))
+      .catch(error => {
+        console.error('Error loading static products:', error);
+        return [];
+      });
   }
+  return productsDataPromise;
+}
+
+async function fetchProducts() {
+  return loadStaticProducts();
+}
+
+async function fetchProductById(id) {
+  const products = await loadStaticProducts();
+  return products.find(p => String(p.id) === String(id)) || null;
 }
 
 function showLoading() {
@@ -237,10 +252,9 @@ const productImages = {};
 async function resolveCartImage(productId) {
   if (productImages[String(productId)]) return productImages[String(productId)];
   try {
-    const res = await fetch(`${SERVER_URL}/api/products/${productId}`);
-    const data = await res.json();
-    if (data.product && data.product.image_url) {
-      productImages[String(productId)] = data.product.image_url;
+    const product = await fetchProductById(productId);
+    if (product && product.image_url) {
+      productImages[String(productId)] = product.image_url;
       renderCartItems();
     }
   } catch (e) { /* keep placeholder */ }
@@ -458,6 +472,7 @@ window.submitDeliveryForm = submitDeliveryForm;
 window.submitPaymentForm = submitPaymentForm;
 window.submitVerificationForm = submitVerificationForm;
 window.fetchProducts = fetchProducts;
+window.fetchProductById = fetchProductById;
 window.showToast = showToast;
 window.sessionId = sessionId;
 window.SERVER_URL = SERVER_URL;

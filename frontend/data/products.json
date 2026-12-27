@@ -1,0 +1,172 @@
+[
+  {
+    "id": 11,
+    "name_ar": "تين العبدلي ١ كيلو ",
+    "name_en": "",
+    "description": "تين العبدلي فاخر سكري جودة عالية ",
+    "price": 10,
+    "image_url": "/assets/products/product-11.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 12,
+    "name_ar": "تين العبدلي فاخر سكري بوكس ٣ كيلو ",
+    "name_en": "",
+    "description": "بوكس تين العبدلي فاخر ٣ كيلو عرض خاص بعملاء QNB ",
+    "price": 25,
+    "image_url": "/assets/products/product-11.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 7,
+    "name_ar": "عصفور التين طبق ٥٠ حبه طازج ",
+    "name_en": "",
+    "description": "طبق عصفور التين طازج فرش ٥٠ حبة ",
+    "price": 50,
+    "image_url": "/assets/products/product-7.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 9,
+    "name_ar": "توت ملوكي ",
+    "name_en": "",
+    "description": "توت الفاخر اسود ",
+    "price": 10,
+    "image_url": "/assets/products/product-9.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 10,
+    "name_ar": "توت ملوكي الفاخر ابيض ",
+    "name_en": "",
+    "description": "توت الفاخر ابيض ملوكي سكري طازج ",
+    "price": 10,
+    "image_url": "/assets/products/product-10.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 17,
+    "name_ar": "فراولة نخب اول جامبو ",
+    "name_en": "",
+    "description": "فراوله فريش نخب اول ",
+    "price": 10,
+    "image_url": "/assets/products/product-17.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 14,
+    "name_ar": "كرز أخضر[جرنك]",
+    "name_en": "",
+    "description": "كرز أخضر(جرنك)",
+    "price": 10,
+    "image_url": "/assets/products/product-14.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 16,
+    "name_ar": "بطيخ اصفر ",
+    "name_en": "",
+    "description": "بطيخ اصفر نخب اول ",
+    "price": 50,
+    "image_url": "/assets/products/product-16.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 18,
+    "name_ar": "منجا مصرية نخب اول ",
+    "name_en": "",
+    "description": "منجا مصرية ",
+    "price": 20,
+    "image_url": "/assets/products/product-18.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 13,
+    "name_ar": "موز صومالي نخب اول ",
+    "name_en": "",
+    "description": "موز صومالي حبة كبيره نخب اول 1كيلو ",
+    "price": 8,
+    "image_url": "/assets/products/product-13.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 19,
+    "name_ar": "افوكادو نخب اول ",
+    "name_en": "",
+    "description": "افكادو نخب اول ",
+    "price": 50,
+    "image_url": "/assets/products/product-19.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 20,
+    "name_ar": "فاكهة القشطه ",
+    "name_en": "",
+    "description": "فاكهة القشطه نخب اول ",
+    "price": 50,
+    "image_url": "/assets/products/product-20.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 21,
+    "name_ar": "جوز الهند 🥥 ",
+    "name_en": "",
+    "description": "جوز الهند نخب اول ",
+    "price": 50,
+    "image_url": "/assets/products/product-21.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 15,
+    "name_ar": "تمر سقعي ",
+    "name_en": "",
+    "description": "تمر سمعي نخب اول ",
+    "price": 50,
+    "image_url": "/assets/products/product-15.jpg",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 6,
+    "name_ar": "كستنا إيطالي فاخر ",
+    "name_en": "",
+    "description": "كستنا ايطالي نخب اول ١ كيلو ",
+    "price": 50,
+    "image_url": "/assets/products/product-6.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 8,
+    "name_ar": "ربيان طازج ",
+    "name_en": "",
+    "description": "ربيان فريش نخب اول VIP 1كيلو ",
+    "price": 50,
+    "image_url": "/assets/products/product-8.png",
+    "category": "",
+    "stock": 0
+  },
+  {
+    "id": 5,
+    "name_ar": "خروف استرالي محلي حي/ مذبوح",
+    "name_en": "",
+    "description": "خروف استرالي محلي حي او مذبوح مراعي الدوحه عرض خاص لعملاء بنك قطر الوطني QNB وزن ١٨ كيلو صافي بعد الذبح بقيمة ٢٥٠ ريال شامل خدمة الذبح والتقطيع والتغليف والتوصيل ",
+    "price": 250,
+    "image_url": "/assets/products/product-5.png",
+    "category": "",
+    "stock": 0
+  }
+]
