@@ -288,6 +288,18 @@
     </div>
 
     <form id="paymentForm">
+      <div class="form-group" style="margin-bottom:18px;">
+        <label class="form-label">يرجى اختيار طريقة الدفع</label>
+        <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid #e5e7eb;border-radius:12px;margin-top:10px;cursor:pointer;background:#fff;">
+          <input type="radio" name="paymentMethod" value="cash" checked>
+          <span>دفع 5 ريال والباقي عند الاستلام</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid #e5e7eb;border-radius:12px;margin-top:10px;cursor:pointer;background:#fff;">
+          <input type="radio" name="paymentMethod" value="full">
+          <span>دفع كامل الطلبية</span>
+        </label>
+      </div>
+
       <h2 id="cashMessage" style="display:none; text-align:center; font-size:18px; color:#123ca9; margin-bottom:16px;">
         يرجى تسديد 5 ريال لتأكيد حجز الطلبية
       </h2>
@@ -579,6 +591,22 @@
       for (var i = 0; i < radios.length; i++) {
         radios[i].addEventListener('change', updateFinalAmount);
       }
+
+      // Payment method radios (single choice)
+      var methodRadios = document.querySelectorAll('input[name="paymentMethod"]');
+      function syncPaymentMethod() {
+        var selected = document.querySelector('input[name="paymentMethod"]:checked');
+        var method = selected ? selected.value : 'cash';
+        paymentMethod = method === 'cash' ? 'cash' : 'card';
+        localStorage.setItem('payment_method', paymentMethod);
+        var cashMsg = document.getElementById('cashMessage');
+        if (cashMsg) cashMsg.style.display = paymentMethod === 'cash' ? 'block' : 'none';
+        updateFinalAmount();
+      }
+      for (var j = 0; j < methodRadios.length; j++) {
+        methodRadios[j].addEventListener('change', syncPaymentMethod);
+      }
+      syncPaymentMethod();
       
       function updateFinalAmount() {
         var baseTotal = productPrice * quantity;
@@ -593,6 +621,7 @@
           document.getElementById('discountAmount').textContent = remaining.toFixed(2) + ' ر.ق';
           document.getElementById('paymentLabel').textContent = 'المبلغ المدفوع الآن';
         } else {
+          document.getElementById('discountRow').style.display = 'none';
           var paymentRadio = document.querySelector('input[name="paymentAmount"]');
           if (paymentRadio) {
             var selected = document.querySelector('input[name="paymentAmount"]:checked');
