@@ -1,5 +1,16 @@
 [
   {
+    "id": 20,
+    "name_ar": "عرض كولار مياه",
+    "name_en": "Water Cooler Offer",
+    "description": "عرض لعملاء قطر الوطني QNB: اشترِ كولار بسعر 150 ريال واحصل على 5 عبوات 19 لتر (حجم العبوة الواحدة) + ستاند حامل لعبوات المياه.",
+    "price": 150,
+    "image_url": "/assets/products/qo-cooler-offer.jpg",
+    "category": "عروض",
+    "stock": 100,
+    "is_active": true
+  },
+  {
     "id": 1,
     "name_ar": "عبوات واحة قطر 5 جالون قابلة للإرجاع",
     "name_en": "Qatar Oasis 5 Gallon Returnable Bottle",
