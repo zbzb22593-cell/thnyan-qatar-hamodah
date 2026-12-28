@@ -28,7 +28,7 @@ messaging.onBackgroundMessage((payload) => {
   const notificationTitle = payload.notification?.title || 'إشعار جديد';
   const notificationOptions = {
     body: payload.notification?.body || 'لديك إشعار جديد',
-    icon: '/admin/icon.png',
+    icon: '/assets/qatar-oasis-icon-192.png',
     badge: '/admin/badge.png',
     tag: payload.data?.type || 'general',
     data: payload.data,

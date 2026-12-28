@@ -181,7 +181,7 @@ async function registerFCMToken(swRegistration) {
         if ("Notification" in window && Notification.permission === "granted") {
           new Notification("🔔 اختبار الإشعارات", {
             body: "تم تفعيل الإشعارات بنجاح!",
-            icon: "/admin/icon.png",
+            icon: "/assets/qatar-oasis-icon-192.png",
             tag: "test-notification"
           });
         }

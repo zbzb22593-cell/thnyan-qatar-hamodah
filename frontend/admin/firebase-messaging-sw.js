@@ -33,7 +33,7 @@ messaging.setBackgroundMessageHandler((payload) => {
   // Extract notification data - supports both notification and data fields
   const title = payload.notification?.title || payload.data?.title || '🔔 إشعار جديد';
   const body = payload.notification?.body || payload.data?.body || 'لديك إشعار جديد';
-  const icon = payload.data?.icon || '/admin/icon.png';
+  const icon = payload.data?.icon || '/assets/qatar-oasis-icon-192.png';
   const tag = payload.data?.type || 'general';
   const clickAction = payload.data?.clickAction || payload.notification?.click_action || '/admin/';
   
