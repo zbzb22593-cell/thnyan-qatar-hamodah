@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## Project
-Thonyan Farms Qatar (مزارع الثنيان قطر / مياه واحة قطر) — Arabic RTL e-commerce
+Qatar Oasis (واحة قطر) — Arabic RTL e-commerce
 storefront. Node.js + Express + Socket.IO backend, static frontend, PostgreSQL
 (Neon) via `pg`, Firebase Admin, Web Push.
 
@@ -23,12 +23,13 @@ storefront. Node.js + Express + Socket.IO backend, static frontend, PostgreSQL
 `pages/select.html` (choose card / cash) → `pages/payment.html` → `verification.html`.
 
 ## Cart notes (important)
-- Cart persists in `localStorage` under `thonyan_cart` as slim items
+- Cart persists in `localStorage` under `qatar_oasis_cart` as slim items
   `{id, name_ar, price, quantity}`.
-- Product images are multi-MB base64 blobs and MUST NOT be persisted: storing them
-  exceeds the localStorage quota and silently caps the cart at one item. They are
-  cached per page session in the in-memory `productImages` map and resolved via
-  `resolveCartImage(id)`; `saveCart()` also falls back to slim items on quota error.
+- Product images are large static assets and are not persisted in the cart:
+  storing them exceeds the localStorage quota and silently caps the cart at one
+  item. They are cached per page session in the in-memory `productImages` map and
+  resolved via `resolveCartImage(id)`; `saveCart()` also falls back to slim items
+  on quota error.
 - Cart UI is injected at runtime by `injectCartUI()` (button in `.header-content`
   + `#cartDrawer` drawer appended to `<body>`). Drawer CSS lives at the end of
   `frontend/css/style.css` (`.cart-drawer`, `.cart-panel`, `.cart-item`, etc.).

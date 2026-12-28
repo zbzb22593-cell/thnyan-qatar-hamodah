@@ -146,6 +146,13 @@ body::before {
   box-shadow: var(--shadow-glow);
 }
 
+.logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
 .logo-text h1 {
   font-size: 20px;
   font-weight: 800;
@@ -1334,6 +1341,10 @@ body.cart-open {
   border-radius: 12px;
   font-size: 20px;
   box-shadow: none;
+}
+
+.home-page .logo-img {
+  height: 40px;
 }
 
 .home-page .logo-text h1 {

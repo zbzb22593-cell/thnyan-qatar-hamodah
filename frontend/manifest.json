@@ -1,7 +1,7 @@
 {
-  "name": "لوحة تحكم مياه واحة قطر",
+  "name": "لوحة تحكم واحة قطر",
   "short_name": "لوحة التحكم",
-  "description": "نظام إدارة الطلبات ومياه واحة قطر",
+  "description": "نظام إدارة الطلبات واحة قطر",
   "start_url": "/admin/",
   "display": "standalone",
   "background_color": "#0f172a",

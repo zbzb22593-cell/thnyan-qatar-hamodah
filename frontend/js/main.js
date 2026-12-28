@@ -243,10 +243,10 @@ document.addEventListener('DOMContentLoaded', () => {
 // ==========================================
 // SHOPPING CART
 // ==========================================
-const CART_KEY = 'thonyan_cart';
+const CART_KEY = 'qatar_oasis_cart';
 
-// Product images are multi-MB base64 blobs, so they are never persisted.
-// Cache them per page session for rendering the cart drawer.
+// Product images are large static assets, so only slim cart items are persisted.
+// Cache image paths per page session for rendering the cart drawer.
 const productImages = {};
 
 async function resolveCartImage(productId) {
